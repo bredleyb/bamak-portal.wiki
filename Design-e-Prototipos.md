@@ -1,26 +1,26 @@
-# Design e protÃ³tipos
+# Design e protótipos
 
-O design de referÃªncia estÃ¡ no [Figma do Portal Bamak](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/). O [handoff consolidado](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/05-design/style-tile-v3-consolidacao.md) descreve a organizaÃ§Ã£o e a utilizaÃ§Ã£o das pÃ¡ginas, variantes e especificaÃ§Ãµes.
+O design de referência está no [Figma do Portal Bamak](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/). O [handoff consolidado](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/05-design/style-tile-v3-consolidacao.md) descreve a organização e a utilização das páginas, variantes e especificações.
 
 ## Consultar no Figma
 
-- [Fundamentos de design](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=120-2): marca, cores, tipografia, composiÃ§Ã£o e iconografia.
+- [Fundamentos de design](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=120-2): marca, cores, tipografia, composição e iconografia.
 - [Biblioteca de componentes](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=299-225): componentes, estados e variantes.
-- [Portal pÃºblico](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-58): telas e estados previstos para visitantes.
-- [ExperiÃªncia guiada](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-59): solicitaÃ§Ã£o de Cabo AÃ©reo e alternativas de interaÃ§Ã£o.
+- [Portal público](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-58): telas e estados previstos para visitantes.
+- [Experiência guiada](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-59): solicitação de Cabo Aéreo e alternativas de interação.
 - [Painel administrativo](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-60): acessos e interfaces operacionais.
-- [ProtÃ³tipos navegÃ¡veis](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-61): percursos demonstrativos.
-- [EspecificaÃ§Ãµes e handoff](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-62): critÃ©rios, rastreabilidade e orientaÃ§Ãµes de implementaÃ§Ã£o.
+- [Protótipos navegáveis](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-61): percursos demonstrativos.
+- [Especificações e handoff](https://www.figma.com/design/v8isMyxA5VJCqYOimNlGjd/?node-id=324-62): critérios, rastreabilidade e orientações de implementação.
 
-## Handoff e validaÃ§Ã£o
+## Handoff e validação
 
-As especificaÃ§Ãµes associam telas, rotas, perfis e estados aos requisitos e fluxos. A implementaÃ§Ã£o deve preservar responsividade, navegaÃ§Ã£o por teclado, foco visÃ­vel, feedback e controle adequado dos dados exibidos.
+As especificações associam telas, rotas, perfis e estados aos requisitos e fluxos. A implementação deve preservar responsividade, navegação por teclado, foco visível, feedback e controle adequado dos dados exibidos.
 
-ProtÃ³tipos, testes de componentes, revisÃ£o visual em navegador real e validaÃ§Ã£o institucional representam evidÃªncias diferentes. O design consolidado no Figma nÃ£o atesta, por si, que uma tela esteja concluÃ­da no sistema.
+Protótipos, testes de componentes, revisão visual em navegador real e validação institucional representam evidências diferentes. O design consolidado no Figma não atesta, por si, que uma tela esteja concluída no sistema.
 
-## DocumentaÃ§Ã£o versionada
+## Documentação versionada
 
 - [Handoff visual consolidado](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/05-design/style-tile-v3-consolidacao.md)
-- [DireÃ§Ã£o visual das interfaces](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/05-design/direcao-visual-interfaces.md)
+- [Direção visual das interfaces](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/05-design/direcao-visual-interfaces.md)
 - [Hierarquia visual, grid e cards](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/05-design/hierarquia-grid-cards.md)
-- [InventÃ¡rio de telas](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/04-arquitetura/inventario-telas.md)
+- [Inventário de telas](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/04-arquitetura/inventario-telas.md)
