@@ -23,7 +23,11 @@ O design de referência está no [Figma do Portal Bamak](https://www.figma.com/d
 | **Textos e controles** | Source Sans 3 |
 | **Comportamento** | Estados, foco, teclado, contraste e responsividade |
 
-![Marca Bamak — assinatura institucional](https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-green.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-white.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-green.png" />
+  <img src="https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-green.png" alt="Logotipo horizontal da Bamak" width="380" />
+</picture>
 
 > [!NOTE]
 > A identidade da interface está detalhada no Figma. O Markdown da Wiki adota a aparência nativa do GitHub e utiliza os ativos de marca como referência visual.

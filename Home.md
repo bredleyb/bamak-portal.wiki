@@ -1,6 +1,10 @@
 # Portal Bamak — Documentação
 
-![Logotipo institucional da Bamak — verde](https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-green.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-white.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-green.png" />
+  <img src="https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-green.png" alt="Logotipo horizontal da Bamak" width="480" />
+</picture>
 
 **Portal institucional-comercial · Engenharia de Software · PAC VIII / Web Apps**
 
