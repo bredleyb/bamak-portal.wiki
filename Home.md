@@ -1,19 +1,38 @@
 # Portal Bamak — Documentação
 
+![Logotipo institucional da Bamak — verde](https://raw.githubusercontent.com/bredleyb/bamak-portal/main/assets/brand/png/bamak-lockup-horizontal-green.png)
+
+**Portal institucional-comercial · Engenharia de Software · PAC VIII / Web Apps**
+
+---
+
 Esta Wiki é o ponto de entrada para a documentação técnica e de produto do **Portal Bamak**, desenvolvido na linha Web Apps do curso de Engenharia de Software da Católica de Santa Catarina, em parceria com a Bamak Equipamentos LTDA.
 
 O projeto reúne um portal institucional-comercial, um catálogo consultivo, canais de contato e funcionalidades administrativas para organizar solicitações recebidas. O atendimento técnico e comercial permanece conduzido pela equipe da empresa.
 
-## Navegação
+## Explore a documentação
 
-| Área | Conteúdo |
-|---|---|
-| [[Produto-e-Escopo]] | Públicos, áreas do sistema, três fluxos de negócio e limites da primeira versão |
-| [[Arquitetura-e-Integracoes]] | Componentes da solução, autenticação, persistência e integrações previstas |
-| [[Design-e-Prototipos]] | Figma, handoff, componentes e evidências necessárias de implementação |
-| [[Desenvolvimento-e-Qualidade]] | Execução local, requisitos de testes, CI, análise estática e rastreabilidade |
-| [[Operacao-e-Publicacao]] | Deploy automatizado, migrações, backups e distinção entre ambiente técnico e release |
-| [[Historico-e-Validacao]] | Evolução do PAC VII ao PAC VIII, validação com parceiro e aceite |
+| Produto e experiência | Engenharia e qualidade | Operação e evidências |
+|:---|:---|:---|
+| **[Produto e escopo](https://github.com/bredleyb/bamak-portal/wiki/Produto-e-Escopo)**<br>Áreas, perfis, FL-01 a FL-03 e limites do produto | **[Arquitetura e integrações](https://github.com/bredleyb/bamak-portal/wiki/Arquitetura-e-Integracoes)**<br>Web, API, dados e serviços previstos | **[Operação e publicação](https://github.com/bredleyb/bamak-portal/wiki/Operacao-e-Publicacao)**<br>CI, deploy, migrações e recuperação |
+| **[Design e protótipos](https://github.com/bredleyb/bamak-portal/wiki/Design-e-Prototipos)**<br>Figma, componentes e handoff | **[Desenvolvimento e qualidade](https://github.com/bredleyb/bamak-portal/wiki/Desenvolvimento-e-Qualidade)**<br>TDD, cobertura, análise estática e PRs | **[Histórico e validação](https://github.com/bredleyb/bamak-portal/wiki/Historico-e-Validacao)**<br>PAC VII, PAC VIII, parceiro e aceite |
+
+> [!TIP]
+> Para consultar a situação de uma funcionalidade, abra a página temática e siga os links para requisitos, Issues e Pull Requests. A especificação vigente permanece nos arquivos versionados do repositório.
+
+
+## Caminho de consulta e validação
+
+```mermaid
+flowchart LR
+    A["Requisitos e escopo"] --> B["Protótipos e handoff"]
+    B --> C["Implementação"]
+    C --> D["Testes e CI"]
+    D --> E["Publicação autorizada"]
+    E --> F["Validação do parceiro"]
+```
+
+*O diagrama representa as evidências que precisam ser relacionadas ao longo do projeto; não afirma que todas as fases foram concluídas.*
 
 ## Fontes canônicas
 

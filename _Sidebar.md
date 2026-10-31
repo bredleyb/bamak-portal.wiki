@@ -1,5 +1,7 @@
 **Portal Bamak**
 
+*Documentação do projeto*
+
 - [Início](https://github.com/bredleyb/bamak-portal/wiki/Home)
 - [Produto e escopo](https://github.com/bredleyb/bamak-portal/wiki/Produto-e-Escopo)
 - [Arquitetura e integrações](https://github.com/bredleyb/bamak-portal/wiki/Arquitetura-e-Integracoes)
@@ -8,7 +10,9 @@
 - [Operação e publicação](https://github.com/bredleyb/bamak-portal/wiki/Operacao-e-Publicacao)
 - [Histórico e validação](https://github.com/bredleyb/bamak-portal/wiki/Historico-e-Validacao)
 
-**Repositório**
+---
+
+**Evidências e código**
 
 - [Código e documentação](https://github.com/bredleyb/bamak-portal)
 - [Issues](https://github.com/bredleyb/bamak-portal/issues)

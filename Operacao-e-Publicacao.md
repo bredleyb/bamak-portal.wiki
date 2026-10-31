@@ -1,10 +1,29 @@
 # Operação e publicação
 
+**Operação controlada** · Ambientes, autorização de publicação, migrações e recuperação.
+
 ## Ambientes e publicação
 
 O repositório contém configuração de infraestrutura conteinerizada, proxy Caddy, integração contínua e um pipeline de deploy com autorização explícita. Há evidência de publicação técnica anterior; o lançamento oficial depende dos fluxos funcionais, das verificações de operação e da validação da Bamak.
 
 O fluxo de deploy usa controles de autorização e de SHA. Publicações que envolvam migrações requerem preparação e backups conforme a documentação vigente.
+
+### Condições para publicação
+
+```mermaid
+flowchart TB
+    MAIN["Commit na main"] --> CI["CI do commit"]
+    CI --> GATE{"Autorização e SHA conferidos?"}
+    GATE -- "não" --> SKIP["Deploy ignorado"]
+    GATE -- "sim" --> PREP["Preparação e backup quando aplicável"]
+    PREP --> DEP["Publicação controlada"]
+    DEP --> VERIFY["Verificação operacional"]
+```
+
+*Modelo resumido dos controles documentados. Execute os procedimentos exclusivamente conforme o workflow vigente e a autorização aplicável.*
+
+> [!WARNING]
+> Uma CI aprovada não indica publicação em produção. A execução de migrações, alterações na VPS e intervenções em dados exigem autorização específica e plano de recuperação.
 
 ## Procedimentos canônicos
 

@@ -1,5 +1,7 @@
 # Produto e escopo
 
+**Visão funcional** · Áreas de navegação, perfis e percursos de atendimento.
+
 O Portal Bamak organiza a presença digital institucional e comercial da empresa e o recebimento de demandas que serão tratadas pela equipe humana.
 
 ## Áreas previstas
@@ -7,6 +9,21 @@ O Portal Bamak organiza a presença digital institucional e comercial da empresa
 **Público:** Home, Institucional, Aplicações, Catálogo, Cabo Aéreo, FAQ, Comunicação e Contato.
 
 **Administrativo:** Painel, Atendimentos, Comunicação e Configurações. A especificação prevê perfis Administrador e Operador com permissões diferentes.
+
+### Percursos funcionais especificados
+
+```mermaid
+flowchart TB
+    V["Visitante"] --> P["Portal público"]
+    P --> C["FL-01 · Contato geral"]
+    P --> A["FL-02 · Cabo Aéreo"]
+    M["Usuário administrativo"] --> N["FL-03 · Comunicação"]
+    C --> T["Registro para atendimento"]
+    A --> F["Ficha e PDF internos"]
+    N --> U["Conteúdo publicado"]
+```
+
+*Fluxos previstos na especificação. O diagrama não representa o estado de implementação de cada etapa.*
 
 ## Três fluxos de negócio
 
@@ -17,6 +34,9 @@ O Portal Bamak organiza a presença digital institucional e comercial da empresa
 | **FL-03 — Comunicação** | Criação e edição administrativa, rascunho, publicação e exibição pública | [RF-COM e RF-CMA](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/03-requisitos/requisitos-user-stories-fluxos-metricas.md) | [#101](https://github.com/bredleyb/bamak-portal/issues/101) |
 
 No Cabo Aéreo, o mapa é opcional e a localização pode ser descrita em texto. O cadastro de requisitos prevê até cinco imagens JPG, PNG ou WebP de até 10 MB cada. A ficha e o PDF são internos e sujeitos à autorização.
+
+> [!IMPORTANT]
+> O atendimento permanece sob responsabilidade da equipe Bamak. No fluxo Cabo Aéreo, localização textual é suficiente; o mapa é opcional, e os anexos e PDFs são privados.
 
 ## Limites
 

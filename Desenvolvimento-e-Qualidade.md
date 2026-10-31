@@ -1,5 +1,7 @@
 # Desenvolvimento e qualidade
 
+**Qualidade verificável** · Código, testes, análise estática e evidências rastreadas por commit.
+
 ## Ambiente local
 
 A execução local utiliza Docker Desktop, Docker Compose e PowerShell. As instruções atualizadas estão no [README do repositório](https://github.com/bredleyb/bamak-portal/blob/main/README.md#executar-localmente), junto à explicação do healthcheck.
@@ -16,6 +18,28 @@ A linha Web Apps exige TDD e cobertura de testes de **ao menos 75% no backend e 
 - [CI versionada](https://github.com/bredleyb/bamak-portal/blob/main/.github/workflows/ci.yml)
 
 Os pipelines incluem verificações da API, Web, scripts de deploy e análise estática SonarQube. Resultados aprovados de CI atestam os jobs correspondentes; testes de navegador, validação do parceiro, revisão externa e publicação estável exigem evidências próprias.
+
+### Verificações automatizadas no GitHub
+
+```mermaid
+flowchart TB
+    PR["Pull request"] --> API["Job API"]
+    PR --> WEB["Job Web"]
+    PR --> SCR["Scripts de deploy"]
+    PR --> SA["SonarQube API"]
+    PR --> SW["SonarQube Web"]
+    API --> CHECK["Conferir verificações do commit"]
+    WEB --> CHECK
+    SCR --> CHECK
+    SA --> CHECK
+    SW --> CHECK
+    CHECK --> REV["Revisar evidências e critérios"]
+```
+
+*Os cinco jobs estão representados como verificações distintas. Aprovação técnica, revisão por colegas, teste cruzado e aceite institucional possuem comprovações próprias.*
+
+> [!IMPORTANT]
+> Cobertura automatizada indica execução e alcance dos testes medidos; a prática de TDD requer rastreabilidade de seus ciclos. A análise estática precisa ser verificada separadamente do lint.
 
 ## Colaboração e qualidade acadêmica
 
