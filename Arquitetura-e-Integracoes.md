@@ -31,7 +31,7 @@ flowchart TB
 | PostgreSQL e Prisma | Persistência e migrações versionadas | [Arquitetura](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/04-arquitetura/arquitetura-web-apps.md) |
 | Armazenamento privado | Anexos de Cabo Aéreo e PDFs de atendimento | [RFC v2](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/02-escopo/rfc-v2-pac-viii.md) |
 | E-mail | Notificações e envio controlado de PDF interno | [Requisitos](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/03-requisitos/requisitos-user-stories-fluxos-metricas.md) |
-| Observabilidade | Healthcheck, logs e monitoramento de falhas | [Arquitetura](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/04-arquitetura/arquitetura-web-apps.md) |
+| Observabilidade | Healthchecks de API, Web e PostgreSQL configurados; logs estruturados, monitoramento de falhas e Sentry previstos na Issue #103 | [Arquitetura](https://github.com/bredleyb/bamak-portal/blob/main/docs/pac-viii/04-arquitetura/arquitetura-web-apps.md) |
 
 ## Limites de implementação e segurança
 

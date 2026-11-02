@@ -26,8 +26,8 @@ flowchart TB
     PR["Pull request"] --> API["Job API"]
     PR --> WEB["Job Web"]
     PR --> SCR["Scripts de deploy"]
-    PR --> SA["SonarQube API"]
-    PR --> SW["SonarQube Web"]
+    API --> SA["SonarQube API"]
+    WEB --> SW["SonarQube Web"]
     API --> CHECK["Conferir verificações do commit"]
     WEB --> CHECK
     SCR --> CHECK

@@ -17,7 +17,7 @@ flowchart TB
     V["Visitante"] --> P["Portal público"]
     P --> C["FL-01 · Contato geral"]
     P --> A["FL-02 · Cabo Aéreo"]
-    M["Usuário administrativo"] --> N["FL-03 · Comunicação"]
+    M["Administrador"] --> N["FL-03 · Comunicação"]
     C --> T["Registro para atendimento"]
     A --> F["Ficha e PDF internos"]
     N --> U["Conteúdo publicado"]
